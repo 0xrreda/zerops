@@ -14,12 +14,11 @@ jobs:
   
     steps:
       - uses: actions/checkout@v4
+      - run: gcc src/main.c -o program
+      - run: ./program
 
       - uses: actions/upload-artifact@v4
         with:
           name: c-program
           path: program
           retention-days: 6
-
-      - run: gcc src/main.c -o program
-      - run: ./program
