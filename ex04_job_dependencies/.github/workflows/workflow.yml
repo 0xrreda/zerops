@@ -15,7 +15,7 @@ jobs:
 
   frontend:
     runs-on: ubuntu-latest
-    need: backend
+    needs: backend
   
     steps:
       - uses: actions/checkout@v4                                                                
