@@ -17,8 +17,8 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
-          name: program
-          path: src/
+          name: c-program
+          path: program
           retention-days: 6
 
       - run: gcc src/main.c -o program
