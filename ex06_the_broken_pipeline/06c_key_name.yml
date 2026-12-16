@@ -1,0 +1,11 @@
+name: Fix Key Name
+on:
+  push:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo hi
+      - run: gcc src/main.c -o program
+      - run: ./program
