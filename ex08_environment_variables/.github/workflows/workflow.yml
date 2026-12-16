@@ -3,18 +3,15 @@ name: Hello ZeroOps
 on:
   push:
   pull_request:
-
+  
 jobs:
   hello:
     runs-on: ubuntu-latest
-  
+    env:
+      PROJECT_NAME: ${{ github.repository }}
+      AUTHOR: ${{ github.actor }}
+
     steps:
       - uses: actions/checkout@v4
-      - name: Build and report CI context                                                                                                                        
-        env:
-          PROJECT_NAME: ${{ github.repository }}
-          AUTHOR: ${{ github.actor }}
-        run: |
-          gcc src/main.c -o program
-          ./program
-          
+      - run: gcc src/main.c -o program
+      - run: ./program
