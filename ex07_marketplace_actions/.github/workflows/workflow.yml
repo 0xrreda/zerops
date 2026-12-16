@@ -14,5 +14,10 @@ jobs:
   
     steps:
       - uses: actions/upload-artifact@v4
+        with:
+        name: program
+        path: src/
+        retention-days: 6
+
       - run: gcc src/main.c -o program
       - run: ./program
