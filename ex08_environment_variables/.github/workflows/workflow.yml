@@ -13,6 +13,6 @@ jobs:
         env:                                                                                          
           PROJECT_NAME: ${{ github.repository }}                                                  
           AUTHOR: ${{ github.author }}                                                        
-        run:                                                                                        
+        run: |                                                                                       
           gcc src/main.c -o program                                                                   
           ./program 
